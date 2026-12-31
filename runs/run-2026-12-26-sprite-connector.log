@@ -1,0 +1,17 @@
+== r211 sprite-connector run 2026-12-26T07:41:11Z ==
+transport: Sprites GitHub connector gateway (http://sprite.internal/v1/gateway/github/<conn-id>), no token in sprite
+{
+  "ts": "2026-12-26T07:41:12.058742+00:00",
+  "source": "github.com/superfly/flyctl",
+  "release": "v0.5.42",
+  "asset": "flyctl_0.5.42_checksums.txt",
+  "asset_bytes": 595,
+  "claimed_sha256": "e85148affad95e874599f1ee0a92396c134cdba6651b6d3dc177d42d40ae79b7",
+  "computed_sha256": "e85148affad95e874599f1ee0a92396c134cdba6651b6d3dc177d42d40ae79b7",
+  "verdict": "MATCH",
+  "via": "sprites-connector:github",
+  "connector_account": "Liuyanfeng1234",
+  "prev_hash": "fb647f430339c17abb13631d956a77e68d82441dd89153ee260361132e58304d",
+  "record_hash": "3e26578f3ac35303ea217d9b46f5dc68710fc3a36208e299d1c839f4fd10345b"
+}
+EXIT=0
